@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body style="background-color: var(--background-color);">
+    <header class="container-fluid">
+        <nav class=" navbar navbar-expand-lg position-fixed top-0 start-0 end-0" style="background-color: var(--background-color); z-index: 1030;">
+            <div class="container container-lg">
+                    <a class="navbar-brand text-white" href="#home"><img src="./images/logo.png" alt="logo image" width="25px"></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"><i class="bi bi-list text-light fs-2"></i></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-lg-auto me-lg-0 text-center gap-lg-5 gap-3 d-flex align-items-center">
+                            <li class="nav-item">
+                                <a class="nav-link active text-white" aria-current="page" href="#home">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white" href="#about">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white" href="#work-experience">Work Experience</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white" href="#technologies">Technologies</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white" href="#projects">Projects</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white" href="#contact-me">Contact me</a>
+                            </li>
+                        </ul>
+                    </div>      
+            </div>
+        </nav>
+    </header>
+    <main style="margin-top: 150px;" class="text-light">
+        <section class="container container-lg mb-5" style="height: 500px;" id="home">
+            <div class="row col-12 text-sm-center text-end mb-5 position-relative hello-message">
+                <p>Hello! I Am <span style="color: var(--primary-color);">Mohamed Abdelmoneim</span></p>
+                <img src="./images/arrow.svg" alt="" style="width: 120px !important; left: 30%; top: 60%;" class="position-absolute bottom-0 translate-middle-x arrow">
+            </div>
+            <section class="row container">
+                <div class="col-sm-6 col-11 justify-content-center d-flex justify-content-sm-between position-relative my-div" style="left: 18px;">
+                    <div class="background-blobs">
+                        <div class="background-blobs-2">
+                            <img src="./images/image 1.png" alt="" class="my-image">
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="col-sm-6 col-12 text-start">
+                    <div class="mx-auto" style="width: 75%;">
+                        <p>A Designer who</p>
+                        <h1>Judges a book by its cover...</h1>
+                        <p>Because if the cover does not impress you what else can?</p>
+                    </div>
+                </div>
+            </section>
+        </section>
+        <section class="container container-lg" id="about">
+            <div class="d-flex flex-column align-items-start gap-4">
+                <div>
+                    <div class="d-flex align-items-center position-relative">
+                        <h1 style="letter-spacing: 2.5px;">I'm a Software Engineer.</h1>
+                        <div class="my-cursor"></div>
+                    </div>
+                    <p class="fs-5">Currently, I'm a Software Engineer at <span><img src="./images/facebook.svg" alt=""><a href="#" class="text-decoration-none text-light" target="_blank"> Facebook</a></span></p>
+                </div>
+                <div>
+                    <div style="width: 59%;" class="def-of-me">
+                        <p style="line-height: 1.6rem; font-size: 1.15rem;">
+                            A self-taught UI/UX designer, functioning in the industry for 3+ years now.
+                            I make meaningful and delightful digital products that create an equilibrium
+                            between user needs and business goals.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="work-experience">
+            <div class="container container-work-lg d-flex justify-content-center mt-5">
+                <div class="d-flex flex-column">
+                    <h1 class="mb-5">Work Experience</h1>
+                    <div class="row row-cols-1 row-cols-lg-2 g-4">
+                        <div class="col">
+                            <div class="card text-light px-5 py-2 mb25" style="border-radius: 15px; border-top: 5px solid var(--primary-color); background: linear-gradient(135deg, #7127BA, #11071F);">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center flex-sm-row flex-column">
+                                    <img src="./images/work-1.png" alt="" height="100px">
+                                    <div class="d-flex flex-column justify-content-sm-between">
+                                        <h5 class="card-title">CIB on the Mobile</h5>
+                                        <p class="card-text">Take your client onboard seamlessly by our amazing tool of digital onboard process.</p>
+                                        <button type="button" class="btn text-light work-btn" style="border: 1px solid var(--primary-color);">Learn More</button>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card text-light px-5 py-2 mb-2" style="border-radius: 15px; border-top: 5px solid var(--primary-color); background: linear-gradient(135deg, #7127BA, #11071F);">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center flex-sm-row flex-column">
+                                    <img src="./images/work-2.png" alt="" height="100px">
+                                    <div class="d-flex flex-column justify-content-sm-between">
+                                        <h5 class="card-title">CIB on the Mobile</h5>
+                                        <p class="card-text">Take your client onboard seamlessly by our amazing tool of digital onboard process.</p>
+                                        <button type="button" class="btn text-light work-btn" style="border: 1px solid var(--primary-color);">Learn More</button>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card text-light px-5 py-2 mb-2" style="border-radius: 15px; border-top: 5px solid var(--primary-color); background: linear-gradient(135deg, #7127BA, #11071F);">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center flex-sm-row flex-column">
+                                    <img src="./images/work-3.png" alt="" height="100px">
+                                    <div class="d-flex flex-column justify-content-sm-between">
+                                        <h5 class="card-title">CIB on the Mobile</h5>
+                                        <p class="card-text">Take your client onboard seamlessly by our amazing tool of digital onboard process.</p>
+                                        <button type="button" class="btn text-light work-btn" style="border: 1px solid var(--primary-color);">Learn More</button>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card text-light px-5 py-2 mb-2" style="border-radius: 15px; border-top: 5px solid var(--primary-color); background: linear-gradient(135deg, #7127BA, #11071F);">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center flex-sm-row flex-column">
+                                    <img src="./images/work-4.png" alt="" height="100px">
+                                    <div class="d-flex flex-column justify-content-sm-between">
+                                        <h5 class="card-title">CIB on the Mobile</h5>
+                                        <p class="card-text">Take your client onboard seamlessly by our amazing tool of digital onboard process.</p>
+                                        <button type="button" class="btn text-light work-btn" style="border: 1px solid var(--primary-color);">Learn More</button>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section style="margin-top: 150px;" id="technologies">
+            <div class="text-center">
+                <p class="text-light fs-5 fw-semibold" style="letter-spacing: 0.17rem;">
+                    I'm currently looking to join a <span style="color: var(--primary-color);">cross-functional</span> team
+                </p>
+                <p class="text-light fw-semibold" style="letter-spacing: 0.10rem;">that values improving people's lives through accessible design </p>
+            </div>
+            <div>
+                <div class="d-flex flex-wrap tech-stack gap-4 justify-content-center mx-auto" style="width: 35%;">
+                    <div class="p-3" style="display: flex; align-items: center; background-color: #251C31; border-radius: 50%;"><img src="./images/figma.png" alt=""></div>
+                    <div><img src="./images/react.png" alt=""></div>
+                    <div><img src="./images/c.png" alt=""></div>
+                    <div><img src="./images/node.png" alt=""></div>
+                    <div><img src="./images/Rectangle 8.png" alt=""></div>
+                    <div><img src="./images/js.png" alt=""></div>
+                    <div><img src="./images/css.png" alt=""></div>
+                    <div><img src="./images/adobe xd.png" alt=""></div>
+                    <div><img src="./images/next.png" alt=""></div>
+                    <div><img src="./images/Rectangle 10.png" alt=""></div>
+                    <div><img src="./images/adobe illustrator.png" alt=""></div>
+                    <div><img src="./images/express.png" alt=""></div>
+                    <div><img src="./images/mongo.png" alt=""></div>
+                </div>
+                <div></div>
+            </div>
+        </section>
+        <section class="container-fluid" style="margin-bottom: 13rem;" id="projects">
+            <div class="container-lg container my-5">
+                <section class="row justify-content-center align-items-center" style="margin-bottom: 11rem;">
+                    <div class="col-md-7 col-12 d-flex flex-column">
+                        <div>
+                            <p style="color: var(--primary-color);" class="fs-3">Featured Project</p>
+                            <h5 style="color: #CCD6F6;">Example Project</h5>
+                        </div>
+                        <div class="p-4 proj-paragraph proj-paragraph-1" style="border-radius: 15px;backdrop-filter: blur(12px); background: linear-gradient(135deg, rgba(255,255,255,0.10),rgba(255,255,255,0.05)); width: 110%; line-height: 1.5rem;">
+                            <p style="color: #CCD6F6;">
+                                A web app for visualizing personalized Spotify data. View your
+                                top artists, top tracks, recently played tracks, and detailed audio
+                                information about each track. Create and save new playlists of
+                                recommended tracks based on your existing playlists and more.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-5 col-12 d-flex align-items-center">
+                        <img src="./images/project.png" alt="" style="width: 120%;" class="proj-image proj-image-1">
+                    </div>
+                </section>
+                <section class="row justify-content-center align-items-center flex-md-row flex-column-reverse">
+                    <div class="col-md-5 col-12 d-flex align-items-center">
+                        <img src="./images/project2.png" alt="" style="width: 120%;" class="proj-image proj-image-2">
+                    </div>
+                    <div class="col-md-7 col-12 d-flex flex-column">
+                        <div class="d-flex flex-column align-items-sm-end">
+                            <p style="color: var(--primary-color);" class="fs-3">Featured Project</p>
+                            <h5 style="color: #CCD6F6;">Example Project</h5>
+                        </div>
+                        <div class="p-4 proj-paragraph proj-paragraph-2" style="border-radius: 15px;backdrop-filter: blur(12px); background: linear-gradient(135deg, rgba(255,255,255,0.10),rgba(255,255,255,0.05)); width: 110%; line-height: 1.5rem;">
+                            <p style="color: #CCD6F6;">
+                                A web app for visualizing personalized Spotify data. View your
+                                top artists, top tracks, recently played tracks, and detailed audio
+                                information about each track. Create and save new playlists of
+                                recommended tracks based on your existing playlists and more.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </section>
+        <section class="container-lg container mb-5" id="contact-me">
+            <section class=" d-flex flex-column justify-content-start text-light mb-3">
+                <div style="margin-bottom: 4rem;">
+                    <h3>Contact</h3>
+                </div>
+                <div style="width: 77%;">
+                    <p class="mb-4" style="line-height: 1.8rem;">
+                        I'm currently looking to join a cross-functional team that values improving people's lives
+                        through accessible design. or have a project in mind? Let's connect.
+                    </p>
+                    <p><a href="mailto:men3m1232006@gmail.com" class="text-decoration-none text-light contact-link" target="_blank">men3m1232006@gmail.com</a></p>
+                </div>
+            </section>
+            <section class="d-flex gap-4 fs-5">
+                <a href="https://www.linkedin.com/in/mohamed-abdelmoneim-284854292/" class="text-light contact-link" target="_blank">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://www.facebook.com/mohamed.abdelmoneim.478706" class="text-light contact-link" target="_blank">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com/me.n.3m/" class="text-light contact-link" target="_blank">
+                    <i class="bi bi-instagram"></i>
+                </a>
+            </section>
+        </section>
+    </main>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="./main.js"></script>
+</body>
+</html>
